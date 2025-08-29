@@ -11,8 +11,8 @@ using WebApiEmployee.Model;
 namespace WebApiEmployee.Migrations
 {
     [DbContext(typeof(EmployeeContext))]
-    [Migration("20250828060030_EmployeeMigration")]
-    partial class EmployeeMigration
+    [Migration("20250828161614_im")]
+    partial class im
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

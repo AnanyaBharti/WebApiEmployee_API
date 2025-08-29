@@ -5,7 +5,7 @@
 namespace WebApiEmployee.Migrations
 {
     /// <inheritdoc />
-    public partial class EmployeeMigration : Migration
+    public partial class im : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
