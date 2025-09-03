@@ -22,3 +22,4 @@ namespace WebApiEmployee.Model
         public DateTime CreatedAt { get; set; } = DateTime.Now;
     }
 }
+
