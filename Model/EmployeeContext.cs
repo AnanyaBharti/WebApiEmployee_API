@@ -9,6 +9,7 @@ namespace WebApiEmployee.Model
         protected EmployeeContext() { }
 
         public DbSet<Employee>  employees { get; set; }
+        public DbSet<User> Users { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
